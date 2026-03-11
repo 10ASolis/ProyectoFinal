@@ -1,0 +1,21 @@
+USUARIOS
+ id (PK)
+ username
+ password
+ rol
+
+EMPLEADOS
+ cedula (PK)
+ nombre
+ puesto_id (FK)
+ usuario_id (FK)
+
+PUESTOS
+ id (PK)
+ puesto
+
+HORARIOS
+ id (PK)
+ empleado_id (FK)
+ horaEntrada
+ horaSalida
